@@ -20,7 +20,7 @@ shellcode= (
    # so the command string ends here.
    # You can delete/add spaces, if needed, to keep the position the same. 
    # The * in this line serves as the position marker              * 
-   "/bin/ls -l; echo Hello 64; /bin/tail -n 4 /etc/passwd          *"
+   "/bin/touch ./test;/bin/ls -l ;/bin/rm ./test ; /bin/ls -l ;    *"
    "AAAAAAAA"   # Placeholder for argv[0] --> "/bin/bash"
    "BBBBBBBB"   # Placeholder for argv[1] --> "-c"
    "CCCCCCCC"   # Placeholder for argv[2] --> the command string
